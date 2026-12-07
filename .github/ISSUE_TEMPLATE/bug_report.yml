@@ -1,0 +1,75 @@
+name: Bug 反馈
+description: 报告游戏中的崩溃、卡关、画面或操作问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填完整，方便定位问题。
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本
+      description: 标题页或压缩包文件名上的版本号
+      placeholder: 例如 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - macOS（Apple Silicon）
+        - macOS（Intel）
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: floor
+    attributes:
+      label: 楼层
+      options:
+        - 第 1 层 · 断墙外廊
+        - 第 2 层 · 钟楼栈道
+        - 第 3 层 · 地窖深井
+        - 第 4 层 · 王座大厅
+        - 标题界面 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？大致在哪个位置？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 进入第 2 层
+        2. 在台边按住 D
+        3. 剑尖穿过台阶，人卡在半空
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期表现
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图或录屏
+      description: 直接把图片或视频拖进输入框即可
+    validations:
+      required: false
+  - type: checkboxes
+    id: extra
+    attributes:
+      label: 附加信息
+      options:
+        - label: 刷新页面重开一局后问题依然存在
