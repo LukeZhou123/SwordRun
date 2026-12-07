@@ -61,15 +61,7 @@ python3 -m http.server 8124
 
 然后浏览器打开 <http://127.0.0.1:8124/index.html>。
 
-### 直接玩网页版
-
-```bash
-git clone https://github.com/LukeZhou123/SwordRun-dev.git
-cd SwordRun-dev
-python3 -m http.server 8124
-```
-
-源码仓库：<https://github.com/LukeZhou123/SwordRun-dev>
+解压后目录里就是全部游戏文件，不需要安装任何依赖，也不需要联网。
 
 ---
 
